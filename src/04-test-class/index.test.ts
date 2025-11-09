@@ -74,7 +74,9 @@ describe('BankAccount', () => {
   test('should set new balance if fetchBalance returned number', async () => {
     const account = getBankAccount(100);
     const newBalance = 75;
-    (random as jest.Mock).mockReturnValueOnce(newBalance).mockReturnValueOnce(1);
+    (random as jest.Mock)
+      .mockReturnValueOnce(newBalance)
+      .mockReturnValueOnce(1);
     await account.synchronizeBalance();
     expect(account.getBalance()).toBe(newBalance);
   });

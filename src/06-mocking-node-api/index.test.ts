@@ -1,8 +1,4 @@
-import {
-  readFileAsynchronously,
-  doStuffByTimeout,
-  doStuffByInterval,
-} from '.';
+import { readFileAsynchronously, doStuffByTimeout, doStuffByInterval } from '.';
 import { existsSync } from 'fs';
 import { readFile } from 'fs/promises';
 import { join } from 'path';
